@@ -24,14 +24,4 @@ events:
 In the `event` dictionary the key must be an int and it will be the CustomRole ID for these events.
 
 ### Available events
-```csharp
-internal enum CustomRoleEvent
-{
-    OnSpawned,
-    OnDied,
-    OnDamaged,
-    OnDamaging,
-    OnInteractingDoor,
-    OnInteractingElevator
-}
-```
+See the [UCR Event List](https://github.com/FoxWorn3365/UncomplicatedCustomRoles/wiki/Specifics#ucs-internal-event-system)
